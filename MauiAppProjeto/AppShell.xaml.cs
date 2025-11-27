@@ -1,10 +1,12 @@
 ﻿namespace MauiAppProjeto
 {
-    public partial class AppShell : Shell
+    public partial class App : Application
     {
-        public AppShell()
+        public App()
         {
             InitializeComponent();
+
+            MainPage = new NavigationPage(new Views.LoginPage());
         }
     }
 }
